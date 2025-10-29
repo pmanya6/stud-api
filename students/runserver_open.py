@@ -1,0 +1,6 @@
+import webbrowser, subprocess
+
+# Start Django server
+subprocess.Popen(["python", "manage.py", "runserver"])
+# Open your desired page
+webbrowser.open_new("http://127.0.0.1:8000/api/students/")
